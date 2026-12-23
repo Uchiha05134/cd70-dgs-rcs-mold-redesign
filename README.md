@@ -1,5 +1,7 @@
 # Resin-Sand-Casting Mold Redesign — Honda CD-70 DGS Component
 
+**[Interactive simulation](https://uchiha05134.github.io/Uchiha05134/projects/mold.html)**
+
 Industrial mold design project completed as Assistant Manager, CAD at **Atlas Engineering Ltd —
 Atlas Mold & Die Center** (Dec 2024 – Oct 2025).
 
